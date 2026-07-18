@@ -1,0 +1,2 @@
+# DPDP Act 2023 Compliance Checker has no third-party dependencies.
+# It runs on the Python 3.8+ standard library only.

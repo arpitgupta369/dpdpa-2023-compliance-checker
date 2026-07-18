@@ -1,0 +1,104 @@
+{
+  "regulation": "Digital Personal Data Protection Act, 2023 (India)",
+  "answer_scale": {"yes": 1.0, "partial": 0.5, "no": 0.0, "na": null},
+  "sections": [
+    {
+      "category": "Notice & Consent",
+      "items": [
+        {"id": "notice", "ref": "s.5", "weight": 5,
+         "question": "Is a clear notice provided to Data Principals (in English + 8th Schedule languages) describing the personal data collected and the purpose of processing?",
+         "remediation": "Publish an itemised privacy notice at/before collection, stating the personal data sought and the specific purpose; offer it in the requested Eighth Schedule language."},
+        {"id": "consent_free", "ref": "s.6(1)", "weight": 5,
+         "question": "Is consent free, specific, informed, unconditional and unambiguous, with a clear affirmative action, and limited to the data necessary for the stated purpose?",
+         "remediation": "Replace bundled/pre-ticked consent with granular, purpose-specific opt-in; ensure no service is conditioned on consent beyond what is necessary."},
+        {"id": "consent_withdraw", "ref": "s.6(4)-(6)", "weight": 4,
+         "question": "Can a Data Principal withdraw consent as easily as it was given, and does processing cease on withdrawal?",
+         "remediation": "Provide a self-service withdrawal mechanism of equal ease to the consent flow; stop processing and instruct processors to do so on withdrawal."}
+      ]
+    },
+    {
+      "category": "Purpose Limitation & Data Minimisation",
+      "items": [
+        {"id": "purpose_limit", "ref": "s.6(1), s.8(1)", "weight": 4,
+         "question": "Is personal data processed only for the specified lawful purpose for which consent was given?",
+         "remediation": "Map every processing activity to a documented purpose; block secondary use not covered by consent or a legitimate use."},
+        {"id": "accuracy", "ref": "s.8(3)", "weight": 3,
+         "question": "Are reasonable measures taken to ensure the completeness, accuracy and consistency of personal data used for decisions or disclosure?",
+         "remediation": "Introduce data-quality checks and a correction workflow before data is used for decisions affecting the Data Principal."},
+        {"id": "retention_erasure", "ref": "s.8(7)", "weight": 4,
+         "question": "Is personal data erased once consent is withdrawn or the purpose is no longer served (unless retention is legally required)?",
+         "remediation": "Define retention schedules per purpose and automate erasure of data (and processor copies) when the purpose lapses."}
+      ]
+    },
+    {
+      "category": "Data Principal Rights",
+      "items": [
+        {"id": "right_access", "ref": "s.11", "weight": 3,
+         "question": "Can Data Principals obtain a summary of their personal data being processed and the identities of Data Fiduciaries/Processors it was shared with?",
+         "remediation": "Build a data-access request handler returning a processing summary and disclosure list within a defined SLA."},
+        {"id": "right_correction_erasure", "ref": "s.12", "weight": 4,
+         "question": "Can Data Principals request correction, completion, updating and erasure of their personal data?",
+         "remediation": "Expose correction and erasure request workflows and propagate changes to all processors."},
+        {"id": "grievance", "ref": "s.13", "weight": 4,
+         "question": "Is a readily available grievance-redressal mechanism published, with a defined response time?",
+         "remediation": "Publish a grievance channel and Grievance Officer contact; log and resolve grievances within the prescribed period before escalation to the Board."},
+        {"id": "nomination", "ref": "s.14", "weight": 2,
+         "question": "Can a Data Principal nominate another individual to exercise their rights in the event of death or incapacity?",
+         "remediation": "Add a nomination facility to the account/consent management interface."}
+      ]
+    },
+    {
+      "category": "Consent Manager",
+      "items": [
+        {"id": "consent_manager", "ref": "s.6(7)-(9)", "weight": 3,
+         "question": "Where a Consent Manager is used, is it registered with the Data Protection Board and does it let Data Principals give, manage, review and withdraw consent through an interoperable platform?",
+         "remediation": "Integrate with a Board-registered Consent Manager, or maintain an auditable consent artefact store that supports review and withdrawal."},
+        {"id": "consent_records", "ref": "s.6, s.8(1)", "weight": 3,
+         "question": "Are consent artefacts (what, when, purpose, version of notice) recorded and auditable?",
+         "remediation": "Persist immutable, timestamped consent records linked to the notice version presented."}
+      ]
+    },
+    {
+      "category": "Security Safeguards & Breach Notification",
+      "items": [
+        {"id": "security_safeguards", "ref": "s.8(5)", "weight": 5,
+         "question": "Are reasonable security safeguards (e.g. access control, encryption, logging) in place to prevent a personal data breach?",
+         "remediation": "Implement access control, encryption at rest/in transit, logging and monitoring proportionate to the sensitivity of the data."},
+        {"id": "breach_notification", "ref": "s.8(6)", "weight": 5,
+         "question": "Is there a process to notify the Data Protection Board and each affected Data Principal in the event of a personal data breach?",
+         "remediation": "Establish an incident response runbook that triggers Board notification and individual notification with prescribed content and timelines."},
+        {"id": "processor_contracts", "ref": "s.8(2)", "weight": 3,
+         "question": "Are Data Processors engaged only under a valid contract, and does the Fiduciary remain accountable for their processing?",
+         "remediation": "Put data-processing agreements in place with every processor, defining purpose, security obligations and breach reporting."}
+      ]
+    },
+    {
+      "category": "Children's Data",
+      "items": [
+        {"id": "child_consent", "ref": "s.9(1)", "weight": 5,
+         "question": "For children (under 18) is verifiable consent of a parent/lawful guardian obtained before processing?",
+         "remediation": "Deploy age-assurance and verifiable parental consent before processing any child's personal data."},
+        {"id": "child_no_harm", "ref": "s.9(2)", "weight": 4,
+         "question": "Is processing that is likely to cause detriment to a child avoided?",
+         "remediation": "Assess and block processing likely to cause detriment to a child's well-being."},
+        {"id": "child_no_tracking", "ref": "s.9(3)", "weight": 4,
+         "question": "Is tracking, behavioural monitoring and targeted advertising directed at children prohibited?",
+         "remediation": "Disable behavioural tracking and targeted advertising for accounts identified as children."}
+      ]
+    },
+    {
+      "category": "Significant Data Fiduciary Duties",
+      "items": [
+        {"id": "dpo", "ref": "s.10(2)(a)", "weight": 4,
+         "question": "If designated a Significant Data Fiduciary, has a Data Protection Officer based in India (answerable to the Board) been appointed?",
+         "remediation": "Appoint an India-based DPO who serves as the point of contact for the grievance mechanism and the Board."},
+        {"id": "dpia_audit", "ref": "s.10(2)(c)", "weight": 4,
+         "question": "Are periodic Data Protection Impact Assessments and independent audits conducted?",
+         "remediation": "Institute a DPIA process for high-risk processing and schedule independent data-protection audits."},
+        {"id": "independent_auditor", "ref": "s.10(2)(b)", "weight": 2,
+         "question": "Has an independent data auditor been appointed to evaluate compliance?",
+         "remediation": "Engage an independent auditor to carry out the audit function required of Significant Data Fiduciaries."}
+      ]
+    }
+  ]
+}
